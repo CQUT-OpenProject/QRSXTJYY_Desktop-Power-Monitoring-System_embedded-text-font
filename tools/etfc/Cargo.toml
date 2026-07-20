@@ -1,0 +1,18 @@
+[package]
+name = "etfc"
+version = "0.1.0"
+edition = "2024"
+authors = ["UE-DND"]
+description = "Compile BDF/TTF/OTF fonts to .etf for embedded-text-font."
+license = "Apache-2.0"
+publish = false
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+ab_glyph = "0.2"
+anyhow = "1.0"
+encoding_rs = "0.8"
+embedded-text-font-core = { path = "../../crates/embedded-text-font-core" }
+
+[dev-dependencies]
+embedded-text-font = { path = "../../crates/embedded-text-font" }

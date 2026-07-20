@@ -1,0 +1,36 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/embedded-text-font-core",
+    "crates/embedded-text-font",
+    "crates/embedded-text-font-font",
+    "crates/embedded-text-font-renderer",
+    "crates/embedded-text-font-eg",
+    "tools/etfc",
+    "examples/shared",
+    "examples/latin",
+    "examples/builtin_ascii",
+    "examples/chinese",
+    "examples/japanese",
+    "examples/variable_width",
+    "examples/italic",
+    "examples/spi_flash",
+    "examples/eg",
+    "examples/layout",
+    "examples/gbk",
+]
+
+[workspace.dependencies]
+embedded-text-font-core = { path = "crates/embedded-text-font-core" }
+embedded-text-font = { path = "crates/embedded-text-font" }
+embedded-text-font-font = { path = "crates/embedded-text-font-font" }
+embedded-text-font-renderer = { path = "crates/embedded-text-font-renderer" }
+embedded-text-font-eg = { path = "crates/embedded-text-font-eg" }
+example-shared = { path = "examples/shared" }
+embedded-graphics = "0.8"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"

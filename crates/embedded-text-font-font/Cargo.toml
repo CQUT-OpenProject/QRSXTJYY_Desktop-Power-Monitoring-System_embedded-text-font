@@ -1,0 +1,11 @@
+[package]
+name = "embedded-text-font-font"
+version = "0.1.0"
+edition = "2024"
+authors = ["UE-DND"]
+description = "Built-in static fonts (such as ASCII 8x16) for embedded-text-font."
+license = "Apache-2.0"
+publish = false
+
+[dependencies]
+embedded-text-font-core.workspace = true

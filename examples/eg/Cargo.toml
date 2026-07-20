@@ -1,0 +1,11 @@
+[package]
+name = "example-eg"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+example-shared.workspace = true
+embedded-text-font-font.workspace = true
+embedded-text-font-eg.workspace = true
+embedded-graphics.workspace = true

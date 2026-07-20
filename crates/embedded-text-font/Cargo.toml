@@ -1,0 +1,11 @@
+[package]
+name = "embedded-text-font"
+version = "0.1.0"
+edition = "2024"
+authors = ["UE-DND"]
+description = "Embedded Text Font (.etf) binary format parser."
+license = "Apache-2.0"
+publish = false
+
+[dependencies]
+embedded-text-font-core.workspace = true

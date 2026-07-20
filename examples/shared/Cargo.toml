@@ -1,0 +1,12 @@
+[package]
+name = "example-shared"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+embedded-text-font-core.workspace = true
+embedded-text-font.workspace = true
+embedded-text-font-eg.workspace = true
+embedded-text-font-renderer.workspace = true
+embedded-graphics.workspace = true

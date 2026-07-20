@@ -1,0 +1,13 @@
+[package]
+name = "embedded-text-font-eg"
+version = "0.1.0"
+edition = "2024"
+authors = ["UE-DND"]
+description = "embedded-graphics 0.8 adapter for embedded-text-font."
+license = "Apache-2.0"
+publish = false
+
+[dependencies]
+embedded-text-font-core.workspace = true
+embedded-text-font-renderer.workspace = true
+embedded-graphics.workspace = true

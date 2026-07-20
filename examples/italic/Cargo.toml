@@ -1,0 +1,13 @@
+[package]
+name = "example-italic"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+example-shared.workspace = true
+embedded-text-font-core.workspace = true
+embedded-text-font.workspace = true
+embedded-text-font-renderer.workspace = true
+embedded-text-font-eg.workspace = true
+embedded-graphics.workspace = true

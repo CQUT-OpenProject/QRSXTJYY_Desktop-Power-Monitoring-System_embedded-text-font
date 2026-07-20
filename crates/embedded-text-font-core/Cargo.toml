@@ -1,0 +1,10 @@
+[package]
+name = "embedded-text-font-core"
+version = "0.1.0"
+edition = "2024"
+authors = ["UE-DND"]
+description = "Core primitive types, traits, and bitmap view abstractions for the embedded-text-font engine."
+license = "Apache-2.0"
+publish = false
+
+[dependencies]
